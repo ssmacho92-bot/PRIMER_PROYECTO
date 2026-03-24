@@ -1,0 +1,35 @@
+body {
+  font-family: Arial;
+  text-align: center;
+}
+
+li {
+  cursor: pointer;
+  margin: 10px;
+}
+
+.completada {
+  text-decoration: line-through;
+  color: gray;
+}
+ul {
+  list-style: none;
+  padding: 0;
+}
+input {
+  padding: 8px;
+  width: 200px;
+}
+
+button {
+  padding: 8px;
+  margin-left: 5px;
+}
+
+li {
+  background: #f2f2f2;
+  padding: 10px;
+  margin: 10px auto;
+  width: 300px;
+  border-radius: 5px;
+}
